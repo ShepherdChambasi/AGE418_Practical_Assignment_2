@@ -10,6 +10,7 @@ The study assesses seasonal cropping systems and vegetation performance across s
 The study focuses on selected farms within the selected district and wards of Mvomero district in Morogoro Region, Tanzania.
 
 A total of six farm boundaries were used for the farm-level assessment. Two(2) from each of the following wards
+
 -Mkindo
 
 -Mtibwa
@@ -50,7 +51,7 @@ The repository provides the study area maps, farm boundary datasets, satellite-d
 ### 8. Author
 **Student:** SHEPHERD SABAS CHAMBASI 
 
-**Registration No: ** AGE/D/2023/0001
+REGISTRATION NO: AGE/D/2023/0001
 
 **Programme:** B.Sc. Agricultural Engineering  
 **Institution:** Sokoine University of Agriculture  
